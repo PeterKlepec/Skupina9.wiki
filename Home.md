@@ -33,6 +33,6 @@ Več informacij o urejanju člankov lahko najdete na [strani pomoči za urejanje
 # **__Člani skupine 9:__**
 1. Gal Cokan(Peter Klepec)
 2. Tim Goršek (aka Tim Goršek)
-3. Kristjan Komel
-4. Nejc (Nejc Riba)
+3. Kristjan Komel (Kriko)
+4. Nejc Gabric(Nejc Riba)
 
