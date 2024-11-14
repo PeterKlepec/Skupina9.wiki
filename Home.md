@@ -30,5 +30,9 @@ Več informacij o urejanju člankov lahko najdete na [strani pomoči za urejanje
 Čeprav Wikipedia teži k natančnosti in nepristranskosti, je bila večkrat kritizirana zaradi možnosti vandalizma in nenatančnih informacij. Skupnost si prizadeva vzdrževati kakovost z orodji za spremljanje sprememb in mehanizmi za preverjanje dejstev.
 
 
-
+#**__Člani skupine 9:__**#
+1. Gal Cokan(Peter Klepec)
+2. Tim Goršek (aka Tim Goršek)
+3. Kristjan Komel
+4. Nejc (Nejc Riba)
 
