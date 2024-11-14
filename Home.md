@@ -1,5 +1,3 @@
-# **WIKI O WIKIPEDIJI**
-
 
 # Wikipedia
 
