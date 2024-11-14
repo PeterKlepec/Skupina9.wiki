@@ -31,8 +31,8 @@ Več informacij o urejanju člankov lahko najdete na [strani pomoči za urejanje
 
 
 # **__Člani skupine 9:__**
-1. Gal Cokan(Peter Klepec)- Vodja dela use kar sužni ne 🧑‍🦽🧑‍🦽‍➡️👨‍🦽👨‍🦽‍➡️👩‍🦽👩‍🦽‍➡️
-2. Tim Goršek (aka Tim Goršek) - Suženj 1
+1. Gal Cokan(Peter Klepec)- Vodja dela use kar sužni ne 👍
+2. Tim Goršek (Timmy👩‍🦽‍➡️) - Suženj 1
 3. Kristjan Komel (Kriko) - Suženj 2 
 4. Nejc Gabric(Nejc Riba) - Suženj 3
 
